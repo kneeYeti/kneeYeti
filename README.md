@@ -1,11 +1,13 @@
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C77D98&center=true&vCenter=true&width=600&lines=Cybersecurity+%26+Development;Research.+Build.+Test.+Refine.)](https://git.io/typing-svg)
-
 
 <div align="center">
 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C77D98&center=true&vCenter=true&width=600&lines=Research.+Build.+Test.+Refine.)](https://git.io/typing-svg)
+
 # Niyati Basel
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C77D98&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Engineering;Cybersecurity+%7C+Software+Development;Learning+through+building)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=C77D98&center=true&vCenter=true&width=600&lines=Computer+Science+%26+Engineering;Cybersecurity+%7C+Software+Development)](https://git.io/typing-svg)
+
+
 
 [![Profile Views](https://komarev.com/ghpvc/?username=kneeYeti&style=for-the-badge&color=C77D98)](https://github.com/kneeYeti)
 [![GitHub followers](https://img.shields.io/github/followers/kneeYeti?style=for-the-badge&logo=github&label=Followers)](https://github.com/kneeYeti?tab=followers)
