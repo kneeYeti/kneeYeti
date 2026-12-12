@@ -14,7 +14,7 @@
 [![GitHub stars](https://img.shields.io/github/stars/kneeYeti?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars)](https://github.com/kneeYeti?tab=repositories)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-niyatibasel-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/niyatibasel)
-[![LeetCode](https://img.shields.io/badge/LeetCode-kneeyeti-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/kneeyeti/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-kneeyeti-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/knee_yeti/)
 [![GitHub](https://img.shields.io/badge/GitHub-kneeYeti-181717?style=flat&logo=github)](https://github.com/kneeYeti)
 
 </div>
@@ -99,7 +99,7 @@ Maulana Abul Kalam Azad University of Technology, West Bengal formerly WBUT
 ## Reach out to me on:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/niyatibasel)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/kneeyeti/)
+[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat&logo=leetcode&logoColor=black)](https://leetcode.com/u/knee_yeti/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/kneeYeti)
 [![Gmail](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:niyatibasel@gmail.com)
 
